@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* smooth scroll */
+html { scroll-behavior: smooth; }
+
+/* theme colors */
+:root{
+  --brand-orange: #d73f09; /* Primary Orange */
+  --text-dark: #1a1a1a;   /* Dark Text */
+  --bg-light: #ffffff;    /* White Background */
+  --bg-dark: #121212;     /* Dark Mode Background */
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+.dark body {
+  background-color: var(--bg-dark);
+  color: #e5e7eb; /* Light Text in Dark Mode */
+}
+
+/******************** Utilities ********************/
+/* orange divider */
+.brand-divider {
+  height: 0.25rem;
+  background-color: var(--brand-orange);
+  border-radius: 0.25rem;
+}
+
+/* card lift */
+.hover-lift { transition-transform: transform 0.2s; }
+.hover-lift:hover { transform: translateY(-0.5rem) scale(1.05); box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1); }
